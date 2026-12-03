@@ -1,4 +1,5 @@
 const express = require("express");
+const cors = require("cors"); // importamos Cors
 const conectarBD= require ("./config/db"); //con esta linea entramos a la carpeta config
 const usuarioRoutes = require("./routes/usuarioRoutes");
 const parqueaderoRoutes = require("./routes/parqueaderoRoutes"); // se importa la ruta parqueadero
@@ -10,6 +11,10 @@ const ticketRoutes = require("./routes/ticketRoutes"); // importo Tickets
 
 const app = express();
 // con la siguiente linea habilitamos la lectura del formato JSON
+
+app.use(cors()); // Permite realizar peticiones desde el react puerto 3000
+use(express.json());
+conectarBD();
 
 app.use(express.json());
 
