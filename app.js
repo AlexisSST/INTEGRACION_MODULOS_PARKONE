@@ -13,8 +13,7 @@ const app = express();
 // con la siguiente linea habilitamos la lectura del formato JSON
 
 app.use(cors()); // Permite realizar peticiones desde el react puerto 3000
-use(express.json());
-conectarBD();
+
 
 app.use(express.json());
 
