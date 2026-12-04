@@ -39,7 +39,7 @@ const servicioTicketSchema = new mongoose.Schema(
       } ,
       estado:{
         type: String,
-        enum:["activo", "finalizado"],
+        enum:["Activo", "Finalizado"],
         default: "Activo"
       }
     },
